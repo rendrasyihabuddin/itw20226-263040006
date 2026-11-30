@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latihan CSS Float</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #b28e2d;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    section {
+      background: white;
+      padding: 30px;
+      margin-bottom: 50px;
+      border-radius: 12px;
+      border: 1px solid #ddd;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #1e40af;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 10px;
+    }
+
+    .text-wrapping img {
+      margin-right: 20px;
+      margin-bottom: 10px;
+      border: 4px solid #fff;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .img-left {
+        float: left;
+    }
+
+    .img-right {
+        float: right;
+    }
+
+    
+    .clearfix::after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+
+    .kolom-container {
+      background-color: #f8fafc;
+      padding: 10px;
+      border-radius: 8px;
+      overflow: auto;
+    }
+
+    .kolom {
+      float: left;
+      width: 31.33%;
+      margin: 1%;
+      padding: 20px;
+      background-color: #dbeafe;
+      border: 1px solid #bfdbfe;
+      min-height: 200px;
+      text-align: center;
+    }
+
+    .gallery-container {
+      padding: 10px;
+      background-color: #f8fafc;
+      overflow: hidden;
+    }
+
+    .gallery-item {
+      float: left;  
+      width: 150px;
+      height: 150px;
+      margin: 10px;
+      background-color: #eee;
+      border: 2px solid #ddd;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .footer-note {
+      background-color: #1e293b;
+      color: #f1f5f9;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Eksperimen CSS Float</h1>
+
+  <section class="text-wrapping clearfix">
+    <h2>1. Text Wrapping</h2>
+    <img src="https://picsum.photos/id/10/200/200" 
+    alt="Gambar 1" class="img-left">
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Laborum expedita neque tempora sequi quidem 
+      similique aliquid quibusdam! Odio tempora non repellat similique velit assumenda itaque nesciunt excepturi 
+      possimus commodi, nihil laborum consectetur iusto minus aperiam, provident id incidunt perferendis. Beatae deleniti, 
+      facilis explicabo eos cum aliquam accusamus. Sit et quis aliquam blanditiis enim ut distinctio, hic tenetur dolor 
+      quia sed delectus, in neque officia commodi molestiae. Cumque aut quibusdam dolores nesciunt facere earum similique
+      perspiciatis, dicta illum reiciendis doloremque error harum nobis culpa eveniet, odit ab labore veritatis a itaque 
+      nisi perferendis. Vero nulla quidem molestias nihil accusantium odit aliquam sequi ratione perferendis reiciendis 
+      optio corrupti magni, eius, dicta numquam culpa deserunt cumque, illum cum in excepturi? Quae autem ratione sapiente 
+      tenetur soluta fugiat omnis culpa magni, impedit error laudantium temporibus voluptate rem saepe dolor est facilis 
+      repudiandae obcaecati delectus accusantium libero. Corrupti quae a asperiores dolorem non architecto labore amet, 
+      atque minima optio illum quos incidunt id sint obcaecati reprehenderit earum? Voluptate quod voluptatum tempore modi. 
+      Iste iusto, fugiat pariatur earum enim et qui. Nemo dolore est quo consequatur minus aperiam culpa doloribus at sint 
+      ut iure, sed illum qui recusandae consectetur suscipit quis architecto, quasi reprehenderit dolorum. Debitis.
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quae facilis, delectus doloremque ex, animi excepturi 
+      quisquam praesentium voluptatibus dolore enim soluta assumenda modi aperiam eius quos provident libero exercitationem 
+      accusantium vitae nisi mollitia amet. Laborum, delectus non! Fugiat dicta autem at quasi porro corporis, quo 
+      exercitationem cupiditate. Dolor, similique explicabo.
+    </p>
+
+    <img src="https://picsum.photos/id/20/200/200" 
+    alt="Gambar 2" class="img-right">
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Culpa, voluptatum optio! Iure nam aspernatur ipsam
+      maxime architecto, exercitationem dolores voluptates quia delectus! Animi, illum iusto rerum est consectetur quis
+      vel amet? Nesciunt, harum alias eum fugit nemo fuga sit suscipit unde perferendis necessitatibus earum, possimus
+      similique ipsa voluptatem, hic eaque!
+    </p>
+
+  </section>
+
+  <section>
+    <h2>2. Layout 3 Kolom</h2>
+    <div class="kolom-container">
+      <div class="kolom">
+        <h3>Kolom 1</h3>
+        <p>ini kolom sebelah kiri</p>
+      </div>
+      <div class="kolom">
+        <h3>Kolom 2</h3>
+        <p>ini kolom tengah</p>
+      </div>
+      <div class="kolom">
+        <h3>Kolom 3</h3>
+        <p>ini kolom sebelah kanan</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Image Gallery</h2>
+    <div class="gallery-container">
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/30/150/150" alt="Gallery 1">
+      </div>
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/40/150/150" alt="Gallery 2">
+      </div>
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/50/150/150" alt="Gallery 3">
+      </div>
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/60/150/150" alt="Gallery 4">
+      </div>
+      <div class="gallery-item">
+        <img src="https://picsum.photos/id/70/150/150" alt="Gallery 5">
+      </div>
+    </div>
+  </section>
+
+</body>
+
+</html>
